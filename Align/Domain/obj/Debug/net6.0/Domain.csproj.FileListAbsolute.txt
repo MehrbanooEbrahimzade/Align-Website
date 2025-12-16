@@ -1,0 +1,49 @@
+D:\Projects\Git Clone\OnionArchitecture\Domain1\bin\Debug\net6.0\Domain.deps.json
+D:\Projects\Git Clone\OnionArchitecture\Domain1\bin\Debug\net6.0\Domain.dll
+D:\Projects\Git Clone\OnionArchitecture\Domain1\bin\Debug\net6.0\Domain.pdb
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\Domain.csproj.AssemblyReference.cache
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\Domain.AssemblyInfoInputs.cache
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\Domain.AssemblyInfo.cs
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\Domain.csproj.CoreCompileInputs.cache
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\Domain.dll
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\refint\Domain.dll
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\Domain.pdb
+D:\Projects\Git Clone\OnionArchitecture\Domain1\obj\Debug\net6.0\ref\Domain.dll
+D:\Align\Align-Site\Align\Domain\bin\Debug\net6.0\Domain.deps.json
+D:\Align\Align-Site\Align\Domain\bin\Debug\net6.0\Domain.dll
+D:\Align\Align-Site\Align\Domain\bin\Debug\net6.0\Domain.pdb
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.csproj.AssemblyReference.cache
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.AssemblyInfoInputs.cache
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.AssemblyInfo.cs
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.csproj.CoreCompileInputs.cache
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.dll
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\refint\Domain.dll
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.pdb
+D:\Align\Align-Site\Align\Domain\obj\Debug\net6.0\ref\Domain.dll
+D:\Projects\AlignSite\Align\Domain\bin\Debug\net6.0\Domain.deps.json
+D:\Projects\AlignSite\Align\Domain\bin\Debug\net6.0\Domain.dll
+D:\Projects\AlignSite\Align\Domain\bin\Debug\net6.0\Domain.pdb
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\Domain.csproj.AssemblyReference.cache
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\Domain.AssemblyInfoInputs.cache
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\Domain.AssemblyInfo.cs
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\Domain.csproj.CoreCompileInputs.cache
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\Domain.dll
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\refint\Domain.dll
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\Domain.pdb
+D:\Projects\AlignSite\Align\Domain\obj\Debug\net6.0\ref\Domain.dll
+D:\Projects\Align-Site\Align\Domain\bin\Debug\net6.0\Domain.deps.json
+D:\Projects\Align-Site\Align\Domain\bin\Debug\net6.0\Domain.dll
+D:\Projects\Align-Site\Align\Domain\bin\Debug\net6.0\Domain.pdb
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.csproj.AssemblyReference.cache
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.AssemblyInfoInputs.cache
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.AssemblyInfo.cs
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.csproj.CoreCompileInputs.cache
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.sourcelink.json
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.dll
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\refint\Domain.dll
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\Domain.pdb
+D:\Projects\Align-Site\Align\Domain\obj\Debug\net6.0\ref\Domain.dll

@@ -1,0 +1,24 @@
+D:\Projects\Align Site\Align\EmailService\bin\Debug\net6.0\EmailService.deps.json
+D:\Projects\Align Site\Align\EmailService\bin\Debug\net6.0\EmailService.dll
+D:\Projects\Align Site\Align\EmailService\bin\Debug\net6.0\EmailService.pdb
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\EmailService.csproj.AssemblyReference.cache
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\EmailService.AssemblyInfoInputs.cache
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\EmailService.AssemblyInfo.cs
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\EmailService.csproj.CoreCompileInputs.cache
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\EmailService.dll
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\refint\EmailService.dll
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\EmailService.pdb
+D:\Projects\Align Site\Align\EmailService\obj\Debug\net6.0\ref\EmailService.dll
+D:\Projects\AlignSite\Align\EmailService\bin\Debug\net6.0\EmailService.deps.json
+D:\Projects\AlignSite\Align\EmailService\bin\Debug\net6.0\EmailService.dll
+D:\Projects\AlignSite\Align\EmailService\bin\Debug\net6.0\EmailService.pdb
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\EmailService.csproj.AssemblyReference.cache
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\EmailService.AssemblyInfoInputs.cache
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\EmailService.AssemblyInfo.cs
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\EmailService.csproj.CoreCompileInputs.cache
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\EmailService.dll
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\refint\EmailService.dll
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\EmailService.pdb
+D:\Projects\AlignSite\Align\EmailService\obj\Debug\net6.0\ref\EmailService.dll

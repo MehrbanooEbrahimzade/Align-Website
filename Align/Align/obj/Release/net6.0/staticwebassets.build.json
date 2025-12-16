@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "Hash": "KX4vLksjZ6TW7YRgVlgQlhOphb8f0tuXtxDIcs3Cnjo=",
+  "Source": "Align",
+  "BasePath": "_content/Align",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Align\\wwwroot",
+      "Source": "Align",
+      "ContentRoot": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\4482765MR35746.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "4482765MR35746.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\4482765MR35746.png"
+    },
+    {
+      "Identity": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR44339.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "Screenshot 2022-07-23 171307MR44339.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Screenshot 2022-07-23 171307MR44339.png"
+    },
+    {
+      "Identity": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR65003.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "Screenshot 2022-07-23 171307MR65003.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Screenshot 2022-07-23 171307MR65003.png"
+    },
+    {
+      "Identity": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR99501.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Align\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "Screenshot 2022-07-23 171307MR99501.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Screenshot 2022-07-23 171307MR99501.png"
+    }
+  ]
+}
