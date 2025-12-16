@@ -1,0 +1,743 @@
+{
+  "Version": 1,
+  "Hash": "oGcAStcv/eGko8n83aeF1xbs1MuzzgtRIbSmL51hfg4=",
+  "Source": "Align",
+  "BasePath": "_content/Align",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Align\\wwwroot",
+      "Source": "Align",
+      "ContentRoot": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\1MR75927.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "1MR75927#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "znksfxt91g",
+      "Integrity": "YQUmmVnHnyXpTBrirTIs4Me6nWS2AAZ25qbAf3muzFI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\1MR75927.png"
+    },
+    {
+      "Identity": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4482765MR35746.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "4482765MR35746#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pscqkagjny",
+      "Integrity": "t4DDFsG1VUOP1SAOTNo8Q/LnaCSuYMVc5C+tN2lonWQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\4482765MR35746.png"
+    },
+    {
+      "Identity": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4482765MR44377.webp",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "4482765MR44377#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "tk8jnyuf60",
+      "Integrity": "026blWISycCYyOomA32rYI0a3T5MAEFm1yppiwqES68=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\4482765MR44377.webp"
+    },
+    {
+      "Identity": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4a234063-afa3-4625-8bad-06248064b211-GOODNIGHT_MOMMY_Amazon_Prime_VideoMR96351.webp",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "4a234063-afa3-4625-8bad-06248064b211-GOODNIGHT_MOMMY_Amazon_Prime_VideoMR96351#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "uyqd8g8ikp",
+      "Integrity": "Ou59j33/+sydO+YEfgxTc2wOXjfWuOAX+R4j2IIRB/E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\4a234063-afa3-4625-8bad-06248064b211-GOODNIGHT_MOMMY_Amazon_Prime_VideoMR96351.webp"
+    },
+    {
+      "Identity": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR44339.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "Screenshot 2022-07-23 171307MR44339#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2voqu0lley",
+      "Integrity": "opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Screenshot 2022-07-23 171307MR44339.png"
+    },
+    {
+      "Identity": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR65003.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "Screenshot 2022-07-23 171307MR65003#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2voqu0lley",
+      "Integrity": "opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Screenshot 2022-07-23 171307MR65003.png"
+    },
+    {
+      "Identity": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR99501.png",
+      "SourceId": "Align",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\",
+      "BasePath": "_content/Align",
+      "RelativePath": "Screenshot 2022-07-23 171307MR99501#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2voqu0lley",
+      "Integrity": "opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Screenshot 2022-07-23 171307MR99501.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "1MR75927.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\1MR75927.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "325536"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YQUmmVnHnyXpTBrirTIs4Me6nWS2AAZ25qbAf3muzFI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YQUmmVnHnyXpTBrirTIs4Me6nWS2AAZ25qbAf3muzFI="
+        }
+      ]
+    },
+    {
+      "Route": "1MR75927.znksfxt91g.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\1MR75927.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "325536"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YQUmmVnHnyXpTBrirTIs4Me6nWS2AAZ25qbAf3muzFI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "znksfxt91g"
+        },
+        {
+          "Name": "label",
+          "Value": "1MR75927.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YQUmmVnHnyXpTBrirTIs4Me6nWS2AAZ25qbAf3muzFI="
+        }
+      ]
+    },
+    {
+      "Route": "4482765MR35746.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4482765MR35746.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1084668"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"t4DDFsG1VUOP1SAOTNo8Q/LnaCSuYMVc5C+tN2lonWQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-t4DDFsG1VUOP1SAOTNo8Q/LnaCSuYMVc5C+tN2lonWQ="
+        }
+      ]
+    },
+    {
+      "Route": "4482765MR35746.pscqkagjny.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4482765MR35746.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1084668"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"t4DDFsG1VUOP1SAOTNo8Q/LnaCSuYMVc5C+tN2lonWQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pscqkagjny"
+        },
+        {
+          "Name": "label",
+          "Value": "4482765MR35746.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-t4DDFsG1VUOP1SAOTNo8Q/LnaCSuYMVc5C+tN2lonWQ="
+        }
+      ]
+    },
+    {
+      "Route": "4482765MR44377.tk8jnyuf60.webp",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4482765MR44377.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "99606"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"026blWISycCYyOomA32rYI0a3T5MAEFm1yppiwqES68=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tk8jnyuf60"
+        },
+        {
+          "Name": "label",
+          "Value": "4482765MR44377.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-026blWISycCYyOomA32rYI0a3T5MAEFm1yppiwqES68="
+        }
+      ]
+    },
+    {
+      "Route": "4482765MR44377.webp",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4482765MR44377.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "99606"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"026blWISycCYyOomA32rYI0a3T5MAEFm1yppiwqES68=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-026blWISycCYyOomA32rYI0a3T5MAEFm1yppiwqES68="
+        }
+      ]
+    },
+    {
+      "Route": "4a234063-afa3-4625-8bad-06248064b211-GOODNIGHT_MOMMY_Amazon_Prime_VideoMR96351.uyqd8g8ikp.webp",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4a234063-afa3-4625-8bad-06248064b211-GOODNIGHT_MOMMY_Amazon_Prime_VideoMR96351.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "672654"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ou59j33/+sydO+YEfgxTc2wOXjfWuOAX+R4j2IIRB/E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "uyqd8g8ikp"
+        },
+        {
+          "Name": "label",
+          "Value": "4a234063-afa3-4625-8bad-06248064b211-GOODNIGHT_MOMMY_Amazon_Prime_VideoMR96351.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ou59j33/+sydO+YEfgxTc2wOXjfWuOAX+R4j2IIRB/E="
+        }
+      ]
+    },
+    {
+      "Route": "4a234063-afa3-4625-8bad-06248064b211-GOODNIGHT_MOMMY_Amazon_Prime_VideoMR96351.webp",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\4a234063-afa3-4625-8bad-06248064b211-GOODNIGHT_MOMMY_Amazon_Prime_VideoMR96351.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "672654"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ou59j33/+sydO+YEfgxTc2wOXjfWuOAX+R4j2IIRB/E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ou59j33/+sydO+YEfgxTc2wOXjfWuOAX+R4j2IIRB/E="
+        }
+      ]
+    },
+    {
+      "Route": "Screenshot 2022-07-23 171307MR44339.2voqu0lley.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR44339.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "244722"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2voqu0lley"
+        },
+        {
+          "Name": "label",
+          "Value": "Screenshot 2022-07-23 171307MR44339.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI="
+        }
+      ]
+    },
+    {
+      "Route": "Screenshot 2022-07-23 171307MR44339.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR44339.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "244722"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI="
+        }
+      ]
+    },
+    {
+      "Route": "Screenshot 2022-07-23 171307MR65003.2voqu0lley.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR65003.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "244722"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2voqu0lley"
+        },
+        {
+          "Name": "label",
+          "Value": "Screenshot 2022-07-23 171307MR65003.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI="
+        }
+      ]
+    },
+    {
+      "Route": "Screenshot 2022-07-23 171307MR65003.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR65003.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "244722"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI="
+        }
+      ]
+    },
+    {
+      "Route": "Screenshot 2022-07-23 171307MR99501.2voqu0lley.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR99501.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "244722"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2voqu0lley"
+        },
+        {
+          "Name": "label",
+          "Value": "Screenshot 2022-07-23 171307MR99501.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI="
+        }
+      ]
+    },
+    {
+      "Route": "Screenshot 2022-07-23 171307MR99501.png",
+      "AssetFile": "D:\\Projects\\Align-Site\\Align\\Align\\wwwroot\\Screenshot 2022-07-23 171307MR99501.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "244722"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 16 Dec 2025 10:29:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-opF+2JMmOa/oL+FuDJyfABI3mvRh76g0ILD145vB/bI="
+        }
+      ]
+    }
+  ]
+}
